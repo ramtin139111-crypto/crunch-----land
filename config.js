@@ -1,2 +1,1 @@
-// Project URL و کلید عمومی (anon / publishable). هرگز service_role را اینجا نگذارید.
-window.CFG={url:"",key:""};
+window.CFG={url:"https://fslbwjgfoqbbtmkngeoz.supabase.co",key:"sb_publishable_peakWhlYYDbp2CpRlBk9JQ_9XdCsl5u"};
